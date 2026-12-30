@@ -1,0 +1,29 @@
+[
+ {
+  "id": "localhost",
+  "title": "LOCALHOST: ISP Simulator",
+  "engine": "Godot 4",
+  "tech": [
+   "Godot 4",
+   "2D"
+  ],
+  "cover": "./localhost.webp",
+  "i18n": {
+   "ru": {
+    "description": "Уютный симулятор управления интернет-провайдером, сетевой инфраструктурой и техническими задачами.",
+    "genre": "2D-симулятор / менеджмент / сети",
+    "status": "В разработке"
+   },
+   "kk": {
+    "description": "Интернет-провайдерді, желілік инфрақұрылымды және техникалық міндеттерді басқаратын жайлы симулятор.",
+    "genre": "2D симулятор / менеджмент / желілер",
+    "status": "Әзірленуде"
+   },
+   "en": {
+    "description": "A cozy simulator about running an internet provider, its network infrastructure and technical tasks.",
+    "genre": "2D Simulation / Management / Networking",
+    "status": "In Development"
+   }
+  }
+ }
+]
